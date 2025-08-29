@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(180deg, #cc3210 0%,white, #0ab72d 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-card {
+  background: rgba(255,255,255,0.97);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(14,165,164,0.12);
+  padding: 40px 32px;
+  width: 70%;
+  margin: 20px 0;
+  max-height: fit-content;
+  text-align: center;
+  position: relative;
+}
+.contact-card h1 {
+  color: #0ea5a4;
+  font-size: 2.1rem;
+  margin-bottom: 12px;
+}
+.lead {
+  color: #2d6cdf;
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.input-field {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  background: #f8fafc;
+  font-size: 1rem;
+  color: #222;
+  outline: none;
+}
+.input-field:focus {
+  border-color: #0ea5a4;
+  box-shadow: 0 4px 18px rgba(14,165,164,0.12);
+}
+.submit-btn {
+  padding: 12px 14px;
+  background: #2d6cdf;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 160ms ease, transform 120ms ease;
+}
+.submit-btn:hover {
+  background: #0ea5a4;
+  transform: translateY(-1px);
+}
+.contact-info {
+  margin: 18px 0;
+  color: #222;
+  font-size: 1rem;
+}
+.contact-info a {
+  color: #2d6cdf;
+  text-decoration: none;
+  font-weight: 600;
+}
+.contact-image {
+  margin: 22px 0 18px 0;
+}
+.contact-image img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(14,165,164,0.10);
+}
+.back-btn {
+  display: inline-block;
+  padding: 10px 28px;
+  background: #0ea5a4;
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(14,165,164,0.10);
+}
+.back-btn:hover {
+  background: #2d6cdf;
+}
